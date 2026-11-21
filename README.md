@@ -1,23 +1,24 @@
 # Gabriel AceStream — Descargas
 
-Descargas oficiales de Gabriel AceStream para Android, Amazon Fire TV y NVIDIA Shield.
+Página pública de distribución de Gabriel AceStream para Android, Amazon Fire TV y NVIDIA Shield.
 
 ## Versión 1.0.2
 
-**Nota:** estos enlaces apuntan a los archivos publicados en el repositorio original de desarrollo. Para descargar, ese repositorio debe ser accesible públicamente; mientras tanto, los enlaces podrían requerir permisos.
+Las tres APK oficiales de la versión 1.0.2 están publicadas como activos de la versión GitHub:
+- [NVIDIA Shield 1.0.2](https://github.com/Pinovski/pinovski-acestream-web/releases/download/android-v1.0.2/Gabriel-AceStream-NVIDIA-Shield-1.0.2.apk)
+- [Amazon Fire TV 1.0.2](https://github.com/Pinovski/pinovski-acestream-web/releases/download/android-v1.0.2/Gabriel-AceStream-Fire-TV-1.0.2.apk)
+- [Android móvil 1.0.2](https://github.com/Pinovski/pinovski-acestream-web/releases/download/android-v1.0.2/Gabriel-AceStream-Mobile-1.0.2.apk)
 
-- **NVIDIA Shield:** [Gabriel-AceStream-NVIDIA-Shield-1.0.2.apk](https://github.com/Pinovski/pinovski-acestream-web/releases/download/android-v1.0.2/Gabriel-AceStream-NVIDIA-Shield-1.0.2.apk)
-- **Amazon Fire TV:** [Gabriel-AceStream-Fire-TV-1.0.2.apk](https://github.com/Pinovski/pinovski-acestream-web/releases/download/android-v1.0.2/Gabriel-AceStream-Fire-TV-1.0.2.apk)
-- **Android móvil:** [Gabriel-AceStream-Mobile-1.0.2.apk](https://github.com/Pinovski/pinovski-acestream-web/releases/download/android-v1.0.2/Gabriel-AceStream-Mobile-1.0.2.apk)
+**Importante:** los binarios aún no se han copiado a este repositorio público. Los enlaces anteriores pertenecen al repositorio privado de desarrollo y no son accesibles para visitantes sin permisos. No los uses para distribuir las APK.
 
-## Qué versión instalar
+## Qué variante instalar
 
-- NVIDIA Shield: utiliza la variante NVIDIA Shield.
-- Amazon Fire TV: utiliza la variante Fire TV.
-- Teléfono o tableta Android: utiliza la variante Mobile.
+- NVIDIA Shield: variante NVIDIA Shield.
+- Amazon Fire TV: variante Fire TV.
+- Teléfono o tableta Android: variante Mobile.
 
-La aplicación es un wrapper WebView de Gabriel AceStream. Requiere un reproductor AceStream compatible instalado por separado.
+La aplicación es un wrapper WebView y requiere un reproductor AceStream compatible instalado por separado.
 
-## Privacidad del proyecto
+## Privacidad
 
-Este repositorio está dedicado a distribuir versiones compiladas. El código fuente y el desarrollo permanecen en el repositorio privado [pinovski-acestream-web](https://github.com/Pinovski/pinovski-acestream-web).
+Este repositorio está dedicado a la distribución de versiones compiladas. El código fuente y el desarrollo permanecen en el [repositorio privado](https://github.com/Pinovski/pinovski-acestream-web).
