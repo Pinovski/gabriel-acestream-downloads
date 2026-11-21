@@ -1,15 +1,14 @@
 # Gabriel AceStream — Descargas
 
-Página pública de distribución de Gabriel AceStream para Android, Amazon Fire TV y NVIDIA Shield.
+Descargas públicas oficiales de Gabriel AceStream para Android, Amazon Fire TV y NVIDIA Shield.
 
 ## Versión 1.0.2
 
-Las tres APK oficiales de la versión 1.0.2 están publicadas como activos de la versión GitHub:
-- [NVIDIA Shield 1.0.2](https://github.com/Pinovski/pinovski-acestream-web/releases/download/android-v1.0.2/Gabriel-AceStream-NVIDIA-Shield-1.0.2.apk)
-- [Amazon Fire TV 1.0.2](https://github.com/Pinovski/pinovski-acestream-web/releases/download/android-v1.0.2/Gabriel-AceStream-Fire-TV-1.0.2.apk)
-- [Android móvil 1.0.2](https://github.com/Pinovski/pinovski-acestream-web/releases/download/android-v1.0.2/Gabriel-AceStream-Mobile-1.0.2.apk)
+- **NVIDIA Shield:** [Descargar APK](https://github.com/Pinovski/gabriel-acestream-downloads/raw/refs/heads/main/Gabriel-AceStream-NVIDIA-Shield-1.0.2.apk)
+- **Amazon Fire TV:** [Descargar APK](https://github.com/Pinovski/gabriel-acestream-downloads/raw/refs/heads/main/Gabriel-AceStream-Fire-TV-1.0.2.apk)
+- **Android móvil:** [Descargar APK](https://github.com/Pinovski/gabriel-acestream-downloads/raw/refs/heads/main/Gabriel-AceStream-Mobile-1.0.2.apk)
 
-**Importante:** los binarios aún no se han copiado a este repositorio público. Los enlaces anteriores pertenecen al repositorio privado de desarrollo y no son accesibles para visitantes sin permisos. No los uses para distribuir las APK.
+Consulta [RELEASES.md](RELEASES.md) para los enlaces de descarga.
 
 ## Qué variante instalar
 
@@ -21,4 +20,4 @@ La aplicación es un wrapper WebView y requiere un reproductor AceStream compati
 
 ## Privacidad
 
-Este repositorio está dedicado a la distribución de versiones compiladas. El código fuente y el desarrollo permanecen en el [repositorio privado](https://github.com/Pinovski/pinovski-acestream-web).
+Este repositorio contiene únicamente las versiones compiladas y la información de descarga. El código fuente y el desarrollo permanecen en el [repositorio privado](https://github.com/Pinovski/pinovski-acestream-web).
